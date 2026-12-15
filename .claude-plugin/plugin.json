@@ -1,0 +1,9 @@
+{
+  "name": "sem-lero",
+  "version": "1.0.0",
+  "description": "Revisão de texto em português do Brasil sem vícios de IA e sem mexer nos fatos (sem-lero-cairan + Zero-Lero).",
+  "author": {
+    "name": "Cairan Moura"
+  },
+  "license": "MIT"
+}

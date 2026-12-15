@@ -1,0 +1,14 @@
+{
+  "name": "sem-lero",
+  "description": "Revisão de texto em português do Brasil sem vícios de IA e sem mexer nos fatos (sem-lero-cairan + Zero-Lero).",
+  "owner": {
+    "name": "Cairan Moura"
+  },
+  "plugins": [
+    {
+      "name": "sem-lero",
+      "source": "./",
+      "description": "Revisão de texto em português do Brasil sem vícios de IA e sem mexer nos fatos (sem-lero-cairan + Zero-Lero)."
+    }
+  ]
+}
